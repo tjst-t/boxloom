@@ -179,6 +179,27 @@
       "extra": {}
     },
     {
+      "id": "14-44",
+      "number": 189,
+      "kind": "task",
+      "title": "開いて確かめる手引きと見本のデッキを用意する(人の確かめ #14・#44 を短くする)",
+      "status": "backlog",
+      "parent": "verify-hypothesis",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "high",
+      "labels": [],
+      "body": "## なぜ\nストーリー #1・#4・#5 の完了条件で残っているのは、PowerPoint・Google Slides・Keynote で開いて確かめること(#14・#44、#5 の「アウトライン表示に題が出る」)だけ。どれも人の手が要るが、何を開いて何を見ればよいかが決まっていないので、人が着手しにくい。\n\n## やること\n- 全部の語彙(標準のブロック・pairs・サブシステム全部・chart の5つの形・表の groups/points/total/continues・画像・notes・source・meta)を使う見本のデッキを、dark・light・report の3つで作る(`examples/renderer-check/`。中身は架空)。\n- `docs/renderer-matrix.md` に、確かめる点ごとの空の表を作る:行=確かめる点(字の折り返しとはみ出し・字体の置き換わり・プレースホルダーとアウトライン表示・スライド番号・chart の「データの編集」で表が開くか・表の結合セル・ノート・コネクタ)、列=4つのアプリ。各行に「どのスライドの何を見るか」を書く。\n- LibreOffice の列だけは自動で埋める(画像にして確かめる)。\n- 確かめに使う PPTX を作るコマンドを1つにまとめる(tools/ の下)。\n\n## 確かめ方\n人がアプリでデッキを開き、表の空欄を埋めるだけで #14・#44 が終わる状態になっている。",
+      "doneWhen": "examples/renderer-check/ に3テンプレートの見本があり、docs/renderer-matrix.md に確かめる点×4アプリの表(LibreOffice の列は埋まっている、他は空欄と見る場所)がある",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-11-30T15:28:24.773Z",
+      "updatedAt": "2026-11-30T15:28:24.773Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "agent-entry",
       "number": 2,
       "kind": "story",
