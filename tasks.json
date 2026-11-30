@@ -418,6 +418,27 @@
       "extra": {}
     },
     {
+      "id": "skill-md",
+      "number": 190,
+      "kind": "task",
+      "title": "SKILL.md:弱い作り手でも図の語彙を選べるようにする(内容の形→図の早見表と最小の例)",
+      "status": "backlog",
+      "parent": "agent-entry",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "## なぜ\ndocs/eval.md の8.5節:Haiku の作り手は Boxloom でも図のサブシステムをほとんど使わず、グラフ・表・箇条だけで組み、fill-ratio に押されて箇条を足した。Boxloom が守ったのは「崩れない」ことと「字の量」で、図の豊かさまでは引き出せていない。\nMemory の決まり(#1287559)により、コンテンツの良し悪しは check で判定しない。直すのは SKILL.md の側。\n\n## やること\n- SKILL.md の冒頭近くに「内容の形 → 使う型」の早見表を置く(docs/patterns.md の R1〜R14 を短く。例:順番のある段階→process/phases、繰り返す→cycle、対立する2つ→pairs、選択肢×観点→matrix、時期→gantt、数の推移→chart)。\n- 型ごとに、そのまま写せる最小の Markdown の例(5〜10行)を付ける。\n- fill-ratio の直し方に「箇条を足す前に、図にできる内容が無いかを見る」の一手を加える。\n- SKILL.md が長くなりすぎないよう、詳しい説明は docs へ逃がす。\n\n## 確かめ方\n例がすべて `boxloom check` を警告なしで通る(試験に入れる)。効果は次の評価のタスクで測る。",
+      "doneWhen": "SKILL.md に内容の形→型の早見表と、型ごとの最小の例があり、例が全部 check を警告なしで通ることを試験で確かめている",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-11-30T15:28:31.613Z",
+      "updatedAt": "2026-11-30T15:28:31.613Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "slide-patterns",
       "number": 3,
       "kind": "story",
