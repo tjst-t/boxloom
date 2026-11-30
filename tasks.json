@@ -200,6 +200,29 @@
       "extra": {}
     },
     {
+      "id": "190-haiku-sonnet",
+      "number": 191,
+      "kind": "task",
+      "title": "評価:#190 の後に Haiku と Sonnet で密度の評価をやり直す(図の豊かさが増えたか)",
+      "status": "backlog",
+      "parent": "verify-hypothesis",
+      "dependsOn": [
+        "skill-md"
+      ],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "## なぜ\ndocs/eval.md の8.6節の限り:小さいモデルは Haiku だけで、中くらいのモデル(Sonnet)は試していない。8.5節では Haiku の Boxloom の側で図のサブシステムが使われなかった。#190 で SKILL.md を直した効果を測る。\n\n## やること\n- #186 の (a) と同じ手順・題材10本・物差し(tools/density_metrics.py)・画像なしで、Boxloom の側だけを Haiku と Sonnet で作らせる(直書きの側は #186 の数を使い、Sonnet だけ直書きも作る)。\n- 数える:要素/枚・文字/枚・使ったサブシステムの種類と数・崩れ(画像で確かめる)。\n- docs/eval.md に9節として足す。#186 の Haiku の Boxloom と比べて、図のサブシステムが増えたかを書く。\n- 見つかったことは表にし、直すべきことは Backlog に起票する(このタスクでは直さない)。",
+      "doneWhen": "docs/eval.md に9節があり、Haiku・Sonnet の Boxloom で使ったサブシステムの数を #186 と並べた表と、見つかったことの起票番号がある",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-11-30T15:28:49.199Z",
+      "updatedAt": "2026-11-30T15:28:49.199Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "agent-entry",
       "number": 2,
       "kind": "story",
