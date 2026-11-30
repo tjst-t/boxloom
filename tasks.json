@@ -61,7 +61,8 @@
       "status": "ready",
       "parent": "verify-hypothesis",
       "dependsOn": [
-        "font-policy"
+        "font-policy",
+        "14-44"
       ],
       "milestone": null,
       "priority": "normal",
@@ -72,7 +73,7 @@
       "refs": [],
       "threads": [],
       "createdAt": "2026-11-11T02:02:58.763Z",
-      "updatedAt": "2026-11-11T02:02:58.763Z",
+      "updatedAt": "2026-11-30T15:29:03.527Z",
       "closedAt": null,
       "extra": {}
     },
