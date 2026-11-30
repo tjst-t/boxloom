@@ -1631,6 +1631,27 @@
       "extra": {}
     },
     {
+      "id": "docs-vision-md-2",
+      "number": 192,
+      "kind": "task",
+      "title": "docs/vision.md を評価の結果に合わせて直す(仮説(2)は「まだ仮説」のままになっている)",
+      "status": "backlog",
+      "parent": "oss-release-prep",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "## なぜ\ndocs/vision.md の1章の「いま」は「AI が密度の高い図に挑むようになる」を**まだ仮説**と書き、#16 だけを指している。その後の #182・#186 の評価(docs/eval.md の7・8節)で、測る道具を持たない作り手では支持された。また、Boxloom の価値は「測る道具が最初からある」ことで、作り手が弱いほど大きい、という結論も出た。一方で、図の豊かさまでは引き出せていない、という限りもある。\n4行目の「6つのストーリー」も、今の Backlog の状態と合っているか見る。README(英語)に同じ主張があれば、合わせて直す。\n\n## やること\n- 1章の「いま」を、評価の結論と限り(8.5・8.6節)に合わせて書き直し、eval.md の節を指す。\n- -fit・check の容量・layout-overflow で build を止めることなど、その後に入った仕組みを「いま」に反映する。\n- 4.1節の「詳細は未確認」は、確かめないなら書き方を弱いまま残す(調べに行かない)。",
+      "doneWhen": "vision.md と README の主張が docs/eval.md の8.5・8.6節の結論・限りと食い違わず、「まだ仮説」の記述が無い(または限りつきに改めてある)",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-11-30T15:28:54.731Z",
+      "updatedAt": "2026-11-30T15:28:54.731Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "gantt-span-text-overflow",
       "number": 37,
       "kind": "bug",
