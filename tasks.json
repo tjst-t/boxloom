@@ -4619,6 +4619,27 @@
       "updatedAt": "2026-12-13T09:28:41.559Z",
       "closedAt": "2026-12-13T09:28:41.559Z",
       "extra": {}
+    },
+    {
+      "id": "gantt-span-check",
+      "number": 203,
+      "kind": "bug",
+      "title": "Gantt:期間の終わり(span の端)に置いた節目の札が枠の右へはみ出す。check は警告を出さない",
+      "status": "ready",
+      "parent": null,
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "## 経緯\n#191(Haiku・Sonnet での密度の評価)で見つけた。examples/density-eval/f9-sonnet/boxloom/t07.bx.md の4枚目(report)。\n\n```gantt\nspan: 2027-06 .. 2027-09\nmilestones:\n  - {at: 2027-09, label: 本番(第1日曜)}\n```\n\nLibreOffice の画像では、軸は6〜8月で終わり、節目の星が右端に立つ。札「★ 2027/9 本番(第1日曜)」は星から右へ伸び、Gantt の枠を越えてページの右の余白まで出る。tools/density_metrics.py は重なり1件(枠と札)を数えた。check は誤りも警告も出さない(annotation-overlap も無い)。\n\n## 確かめ方\n- 上の Gantt を3つのテンプレートで build し、札の矩形が Gantt の枠の中にあるかを試験で見る。\n- 節目が span の端(または端の近く)にあるときは、札を星の左に寄せる。寄せても入らなければ警告を出す。",
+      "doneWhen": "span の端にある節目の札が、3テンプレートとも Gantt の枠の中に収まる(試験で矩形を確かめる)。収まらない場合は check が警告を出す",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-12-13T09:47:42.964Z",
+      "updatedAt": "2026-12-13T09:47:42.964Z",
+      "closedAt": null,
+      "extra": {}
     }
   ]
 }
