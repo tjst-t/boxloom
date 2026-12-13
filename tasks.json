@@ -4383,7 +4383,7 @@
       "number": 193,
       "kind": "bug",
       "title": "README の Commands の表が崩れている(fonts の行が表の外にある)",
-      "status": "in-progress",
+      "status": "done",
       "parent": null,
       "dependsOn": [],
       "milestone": null,
@@ -4391,7 +4391,7 @@
       "labels": [],
       "body": "#192 の Fork が見つけた。README.md の Commands の表で、`fonts` の行が表の後ろの段落(-template の説明)の下に離れて置かれ、表の行として出ない。あわせて、同梱のテンプレートの名前に report が抜けており、`templates`・`mcp` のコマンドが表に無い。",
       "doneWhen": "README の Commands の表に fonts・templates・mcp の行があり、表が途中で切れていない。同梱のテンプレートの名前が templates/ のファイル(dark・light・report)と合う",
-      "resolution": null,
+      "resolution": "db53295 で直した。fonts の行を表に戻し、templates・mcp の行と report のテンプレート名を足した。tools/ci.sh が通った。",
       "refs": [],
       "threads": [
         {
@@ -4400,8 +4400,8 @@
         }
       ],
       "createdAt": "2026-12-13T08:40:58.008Z",
-      "updatedAt": "2026-12-13T08:40:58.008Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T08:48:16.393Z",
+      "closedAt": "2026-12-13T08:48:16.393Z",
       "extra": {}
     }
   ]
