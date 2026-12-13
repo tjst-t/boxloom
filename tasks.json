@@ -500,7 +500,7 @@
       "number": 201,
       "kind": "task",
       "title": "誤りの hint:`:::subject 見出し` の後ろを空にした pairs の側に、見出しの後に本文を置く形を示す",
-      "status": "in-progress",
+      "status": "done",
       "parent": "agent-entry",
       "dependsOn": [],
       "milestone": null,
@@ -508,7 +508,7 @@
       "labels": [],
       "body": "## 経緯\n#191 で、Sonnet の Boxloom の作り手が pairs の側を次のように書き、2つの題材(t04・t05)で誤りになった。\n\n```\n:::subject 費用\n:::\n```\n\n出る誤りは `misplaced-content`「:::subject の中が空です」だけで、hint が無い。作り手は側の見出しを開きの行に書けば済むと読んでいた。SKILL.md の表には「開きの行の後ろに短い見出し、その後に1〜4のブロック」と書いてある。#188 で開きの行に文を続けた囲み(:::source など)には3行の形を出す hint を足しているので、それに合わせる。\n\n## 確かめ方\n上の書き方を check して、hint に「見出しの後に段落・箇条などを1つ以上置く(見出しだけなら開きの行に書かずに本文に書く)」形が出ることを試験で見る。",
       "doneWhen": "側が空の :::subject・:::response の誤りに直し方の hint が付き、試験で確かめてある",
-      "resolution": null,
+      "resolution": "空の :::subject・:::response の誤りに、見出しの後に段落・箇条などを1つ以上置く形(見出しだけなら中身に書く形)を示す英語の hint を付け、pairs_empty_side_test.go で確かめた(0c867ac)。",
       "refs": [],
       "threads": [
         {
@@ -517,8 +517,8 @@
         }
       ],
       "createdAt": "2026-12-13T09:47:17.006Z",
-      "updatedAt": "2026-12-13T10:55:42.517Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T12:08:43.910Z",
+      "closedAt": "2026-12-13T12:08:43.910Z",
       "extra": {}
     },
     {
