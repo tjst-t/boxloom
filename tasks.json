@@ -4997,7 +4997,7 @@
       "number": 217,
       "kind": "task",
       "title": "英語の資料で PPTX の文字の言語の属性(a:rPr lang・c:lang)を en-US にする",
-      "status": "ready",
+      "status": "in-progress",
       "parent": null,
       "dependsOn": [],
       "milestone": null,
@@ -5007,9 +5007,14 @@
       "doneWhen": "英語の資料(lang 無しか lang: en)の PPTX で、文字の lang 属性が en-US になり ja-JP が0件。日本語の資料の PPTX は outputs-golden.json の hash が変わらない。字の測りとのずれの有無を docs/fonts.md に書く。禁止語つき tools/ci.sh と samples が通る。",
       "resolution": null,
       "refs": [],
-      "threads": [],
+      "threads": [
+        {
+          "projectId": "6c989bef-a72e-40ee-9c2e-c559fbdd77e3",
+          "threadId": "0d5c04a5-6a7a-4131-bbd1-1943cc5d46a4"
+        }
+      ],
       "createdAt": "2026-12-13T13:09:40.943Z",
-      "updatedAt": "2026-12-13T13:09:40.943Z",
+      "updatedAt": "2026-12-13T13:10:14.909Z",
       "closedAt": null,
       "extra": {}
     }
