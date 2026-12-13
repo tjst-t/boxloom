@@ -210,7 +210,7 @@
       "number": 191,
       "kind": "task",
       "title": "評価:#190 の後に Haiku と Sonnet で密度の評価をやり直す(図の豊かさが増えたか)",
-      "status": "ready",
+      "status": "in-progress",
       "parent": "verify-hypothesis",
       "dependsOn": [
         "skill-md"
@@ -222,9 +222,14 @@
       "doneWhen": "docs/eval.md に9節があり、Haiku・Sonnet の Boxloom で使ったサブシステムの数を #186 と並べた表と、見つかったことの起票番号がある",
       "resolution": null,
       "refs": [],
-      "threads": [],
+      "threads": [
+        {
+          "projectId": "6c989bef-a72e-40ee-9c2e-c559fbdd77e3",
+          "threadId": "0d5c04a5-6a7a-4131-bbd1-1943cc5d46a4"
+        }
+      ],
       "createdAt": "2026-11-30T15:28:49.199Z",
-      "updatedAt": "2026-12-13T08:26:55.742Z",
+      "updatedAt": "2026-12-13T08:57:45.679Z",
       "closedAt": null,
       "extra": {}
     },
