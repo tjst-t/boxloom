@@ -2079,7 +2079,9 @@
       "title": "Go の module の名前を github.com/tjst-t/boxloom/boxloom に変え、README に go install を書く",
       "status": "ready",
       "parent": "oss-release-prep",
-      "dependsOn": [],
+      "dependsOn": [
+        "pptx-a-rpr-lang-c-lang-en-us"
+      ],
       "milestone": null,
       "priority": "normal",
       "labels": [],
@@ -2094,7 +2096,7 @@
         }
       ],
       "createdAt": "2026-12-13T13:16:07.391Z",
-      "updatedAt": "2026-12-13T13:16:18.686Z",
+      "updatedAt": "2026-12-13T13:17:05.251Z",
       "closedAt": null,
       "extra": {}
     },
