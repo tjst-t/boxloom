@@ -500,7 +500,7 @@
       "number": 201,
       "kind": "task",
       "title": "誤りの hint:`:::subject 見出し` の後ろを空にした pairs の側に、見出しの後に本文を置く形を示す",
-      "status": "ready",
+      "status": "in-progress",
       "parent": "agent-entry",
       "dependsOn": [],
       "milestone": null,
@@ -510,9 +510,14 @@
       "doneWhen": "側が空の :::subject・:::response の誤りに直し方の hint が付き、試験で確かめてある",
       "resolution": null,
       "refs": [],
-      "threads": [],
+      "threads": [
+        {
+          "projectId": "6c989bef-a72e-40ee-9c2e-c559fbdd77e3",
+          "threadId": "0d5c04a5-6a7a-4131-bbd1-1943cc5d46a4"
+        }
+      ],
       "createdAt": "2026-12-13T09:47:17.006Z",
-      "updatedAt": "2026-12-13T09:47:17.006Z",
+      "updatedAt": "2026-12-13T10:55:42.517Z",
       "closedAt": null,
       "extra": {}
     },
