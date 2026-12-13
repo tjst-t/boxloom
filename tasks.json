@@ -2077,7 +2077,7 @@
       "number": 218,
       "kind": "task",
       "title": "Go の module の名前を github.com/tjst-t/boxloom/boxloom に変え、README に go install を書く",
-      "status": "in-progress",
+      "status": "done",
       "parent": "oss-release-prep",
       "dependsOn": [
         "pptx-a-rpr-lang-c-lang-en-us"
@@ -2087,7 +2087,7 @@
       "labels": [],
       "body": "人が決めた(2026-12-13)。いまの go.mod は `module boxloom` なので、`go install` で入れられない。#196(配る実行ファイル)は done。\n\n- boxloom/go.mod の module を github.com/tjst-t/boxloom/boxloom にし、import をすべて直す(cmd/boxloom、試験、examples/libuse の replace など)。\n- module がリポジトリの下のフォルダにあるので、Go の版のタグは `boxloom/vX.Y.Z` の形が要る。release.yml・docs/build.md のタグの扱いを合わせる(例:`vX.Y.Z` と `boxloom/vX.Y.Z` を同じ commit に付ける)。\n- README の Install に `go install github.com/tjst-t/boxloom/boxloom/cmd/boxloom@latest` を書く。docs/library.md・guide.md・CONTRIBUTING の import の例も直す。",
       "doneWhen": "go.mod の module が github.com/tjst-t/boxloom/boxloom。grep で古い import(`\"boxloom\"` を module として指すもの)が0件。examples/libuse が build できる。リポジトリの外の空のフォルダで、replace を使った go install(またはローカルの GOPROXY=off の確かめ)で cmd/boxloom が入る。README に go install があり、版のタグの形が docs/build.md に書いてある。禁止語つき tools/ci.sh と samples が通る。",
-      "resolution": null,
+      "resolution": "main に 8c5b32b を早送りで入れた。module を github.com/tjst-t/boxloom/boxloom に変え、import・examples/libuse・文書（README Install・library・guide・build の版のタグ・SKILL.md・CHANGELOG）を直した。go install で入れたものは module の版を名乗る。ローカルの clone に git の insteadOf を向けて go install @latest が入ることを確かめた。禁止語つきの ci.sh と samples が通った。",
       "refs": [],
       "threads": [
         {
@@ -2096,8 +2096,8 @@
         }
       ],
       "createdAt": "2026-12-13T13:16:07.391Z",
-      "updatedAt": "2026-12-13T13:31:52.852Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T13:42:52.082Z",
+      "closedAt": "2026-12-13T13:42:52.082Z",
       "extra": {}
     },
     {
