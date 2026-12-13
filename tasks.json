@@ -5025,7 +5025,7 @@
       "number": 217,
       "kind": "task",
       "title": "英語の資料で PPTX の文字の言語の属性(a:rPr lang・c:lang)を en-US にする",
-      "status": "in-progress",
+      "status": "done",
       "parent": null,
       "dependsOn": [],
       "milestone": null,
@@ -5033,7 +5033,7 @@
       "labels": [],
       "body": "#215(meta.lang)の残り。英語の資料でも a:rPr lang=\"ja-JP\"・c:lang が ja-JP のままで、PowerPoint の校正の言語が日本語になる。docs/fonts.md は「ja-JP のとき記号を和文の字体で描く」前提で字を測っているので、属性を替えると測りと描く側の字体の選び方がずれるおそれがある。まず、ずれが出るか(記号の幅・a:ea と a:latin の選ばれ方)を調べ、ずれない形で deckLang に合わせて lang を書く。altLang の併用も候補。",
       "doneWhen": "英語の資料(lang 無しか lang: en)の PPTX で、文字の lang 属性が en-US になり ja-JP が0件。日本語の資料の PPTX は outputs-golden.json の hash が変わらない。字の測りとのずれの有無を docs/fonts.md に書く。禁止語つき tools/ci.sh と samples が通る。",
-      "resolution": null,
+      "resolution": "dd5d200。英語の資料は en-US、日本語の資料は ja-JP(golden 不変)。英語の資料では U+2000〜U+2E7F を欧文・和文の字体の広いほうで測る(箇条の印は除く)。docs/fonts.md 10章。",
       "refs": [],
       "threads": [
         {
@@ -5042,8 +5042,8 @@
         }
       ],
       "createdAt": "2026-12-13T13:09:40.943Z",
-      "updatedAt": "2026-12-13T13:10:14.909Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T13:31:04.484Z",
+      "closedAt": "2026-12-13T13:31:04.484Z",
       "extra": {}
     }
   ]
