@@ -1921,7 +1921,7 @@
       "number": 205,
       "kind": "task",
       "title": "警告・誤りの hint を英語にする(message と同じく)",
-      "status": "ready",
+      "status": "in-progress",
       "parent": "oss-release-prep",
       "dependsOn": [],
       "milestone": null,
@@ -1931,9 +1931,14 @@
       "doneWhen": "boxloom/ の Go のソース(試験を除く)で hint に入る文字列に U+3000 以降の文字が0件(grep で測る)。guide.md の日本語 hint の注記を外した。tools/ci.sh が通る",
       "resolution": null,
       "refs": [],
-      "threads": [],
+      "threads": [
+        {
+          "projectId": "6c989bef-a72e-40ee-9c2e-c559fbdd77e3",
+          "threadId": "0d5c04a5-6a7a-4131-bbd1-1943cc5d46a4"
+        }
+      ],
       "createdAt": "2026-12-13T10:02:45.604Z",
-      "updatedAt": "2026-12-13T10:02:45.604Z",
+      "updatedAt": "2026-12-13T10:55:36.562Z",
       "closedAt": null,
       "extra": {}
     },
