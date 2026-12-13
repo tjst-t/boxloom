@@ -543,6 +543,27 @@
       "extra": {}
     },
     {
+      "id": "gantt-4",
+      "number": 207,
+      "kind": "task",
+      "title": "(仕様の判断)節目だけの Gantt(行の区間なし)を書けるようにするか",
+      "status": "backlog",
+      "parent": "agent-entry",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "low",
+      "labels": [],
+      "body": "#202 で、時点が並ぶ予定は R5 の gantt(時点は milestones、あいだの仕事は行の区間)と決めた。今の Schema では gantt の groups は1つ以上、segments の status は必須なので、あいだの仕事が無い「節目だけの予定」は書けない。\n書けるようにするかは IR の Schema の変更で、仕様の判断になる(人に上げる)。作り手が実際に困っていると分かってから(評価の流し直しなど)判断する。",
+      "doneWhen": "書けるようにするか否かが決まり、するなら Schema・docs/ir.md・patterns.md・SKILL.md が合っている",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-12-13T10:44:45.151Z",
+      "updatedAt": "2026-12-13T10:44:45.151Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "slide-patterns",
       "number": 3,
       "kind": "story",
