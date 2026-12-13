@@ -4890,7 +4890,7 @@
       "number": 212,
       "kind": "task",
       "title": "boxloom/out/ の見本の PPTX を今の main で作り直し、元の文書が無いものを片付ける",
-      "status": "ready",
+      "status": "in-progress",
       "parent": null,
       "dependsOn": [
         "1-2",
@@ -4903,9 +4903,14 @@
       "doneWhen": "out/ の PPTX が今の main で作ったものと同じ。元の文書が無いものは消え、どこからも指されていない。tools/validate_pptx.py で誤りなし。禁止語つきの tools/ci.sh が通る",
       "resolution": null,
       "refs": [],
-      "threads": [],
+      "threads": [
+        {
+          "projectId": "6c989bef-a72e-40ee-9c2e-c559fbdd77e3",
+          "threadId": "0d5c04a5-6a7a-4131-bbd1-1943cc5d46a4"
+        }
+      ],
       "createdAt": "2026-12-13T11:47:30.664Z",
-      "updatedAt": "2026-12-13T11:47:30.664Z",
+      "updatedAt": "2026-12-13T12:18:35.635Z",
       "closedAt": null,
       "extra": {}
     }
