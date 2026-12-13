@@ -5045,6 +5045,27 @@
       "updatedAt": "2026-12-13T13:31:04.484Z",
       "closedAt": "2026-12-13T13:31:04.484Z",
       "extra": {}
+    },
+    {
+      "id": "worktree-release-sh-version-commit-main",
+      "number": 219,
+      "kind": "bug",
+      "title": "worktree の中で release.sh を流すと version の commit が main の HEAD になる",
+      "status": "backlog",
+      "parent": null,
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "low",
+      "labels": [],
+      "body": "#218 の Fork が見つけた。.worktrees/<名前> で tools/release.sh を流すと、`boxloom version` の commit が worktree のものでなく main の HEAD になった。Go が外の .git を VCS の根として読んでいるらしい。普通の checkout と CI では起きない見込みだが確かめていない。開発の手元だけの話なので低い優先。release.sh で git rev-parse HEAD を ldflags で埋めるのが候補。",
+      "doneWhen": "worktree の中で release.sh で作った実行ファイルの version が、その worktree の HEAD の commit を出す。普通の checkout でも同じ。",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-12-13T13:43:17.449Z",
+      "updatedAt": "2026-12-13T13:43:17.449Z",
+      "closedAt": null,
+      "extra": {}
     }
   ]
 }
