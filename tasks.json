@@ -1131,7 +1131,7 @@
       "number": 44,
       "kind": "task",
       "title": "chart:円の小さい扇のラベルから項目の名前が落ちる件の扱いを決める(PowerPoint で開く確かめは #195 へ移した)",
-      "status": "in-progress",
+      "status": "done",
       "parent": "canvas-patterns",
       "dependsOn": [],
       "milestone": null,
@@ -1139,7 +1139,7 @@
       "labels": [],
       "body": "#38 で chart(PowerPoint の本物のグラフ+埋め込み xlsx)を入れた。PowerPoint で開いて確かめる部分は、人がアプリで開けないので #195(人の手が要る、低い優先)へ移した。\n\nここで残すこと:Google Slides で、円の一番小さい扇のラベルから項目の名前が落ちた(docs/subsystem.md の12節)。手当てが要るかを決めて、要るなら入れる(例:ラベルの位置を bestFit にする・凡例を出す・名前を引き出し線つきで外に出す)。アプリで開かずに確かめられる範囲で決める:PPTX の c:dLbls の指定・LibreOffice での見た目・OOXML の仕様で各アプリの既定の扱い。決めたことは docs/subsystem.md の12節に書く。",
       "doneWhen": "円の小さい扇のラベルの扱いが docs/subsystem.md の12節に決めて書いてあり、手当てを入れたなら試験と LibreOffice の画像で確かめている。tools/ci.sh が通る",
-      "resolution": null,
+      "resolution": "円の真上・真下に近い扇のラベルを「名前 値」の1行、左右の扇を2行にし、引き出し線を出した(commit 2aa829a)。docs/subsystem.md の12節「円の扇のラベル」に案の比較と理由。Google Slides・PowerPoint での確かめは #195。",
       "refs": [],
       "threads": [
         {
@@ -1148,8 +1148,8 @@
         }
       ],
       "createdAt": "2026-11-11T05:28:27.852Z",
-      "updatedAt": "2026-12-13T09:47:40.054Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T10:30:14.610Z",
+      "closedAt": "2026-12-13T10:30:14.610Z",
       "extra": {}
     },
     {
