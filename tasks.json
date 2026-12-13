@@ -1718,7 +1718,7 @@
       "number": 200,
       "kind": "task",
       "title": "表紙の題でも最後の1〜2字だけ次の行に送られることがあるかを確かめ、あれば直す",
-      "status": "ready",
+      "status": "in-progress",
       "parent": null,
       "dependsOn": [],
       "milestone": null,
@@ -1728,9 +1728,14 @@
       "doneWhen": "表紙の題で最後の1〜2字だけ送られるかを3テンプレートで確かめた結果が docs/fidelity.md の3章にあり、起きるなら直して試験がある。tools/ci.sh が通る",
       "resolution": null,
       "refs": [],
-      "threads": [],
+      "threads": [
+        {
+          "projectId": "6c989bef-a72e-40ee-9c2e-c559fbdd77e3",
+          "threadId": "0d5c04a5-6a7a-4131-bbd1-1943cc5d46a4"
+        }
+      ],
       "createdAt": "2026-12-13T09:29:18.994Z",
-      "updatedAt": "2026-12-13T09:47:18.763Z",
+      "updatedAt": "2026-12-13T10:45:37.607Z",
       "closedAt": null,
       "extra": {}
     },
