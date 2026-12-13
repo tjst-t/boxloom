@@ -517,6 +517,27 @@
       "extra": {}
     },
     {
+      "id": "skill-md-4-6-9-process-process-gantt",
+      "number": 202,
+      "kind": "task",
+      "title": "SKILL.md:日付のついた数段の予定(4月 決定→6月 募集→9月 開始)を process で書く作り手が多い。process と gantt の境を早見表に書く",
+      "status": "ready",
+      "parent": "agent-entry",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "## 経緯\n#191 で、日付つきの予定(題材の「進め方:4月 試行の決定、6月 職員の募集、9月 試行の開始、翌3月 評価」など)を、作り手が process で書いた。Haiku では4本(t01・t02・t05・t10)、Sonnet では3本(t01・t02・t05)ある。process の段の名前や detail に月を書いている。\n\nSKILL.md の0節の早見表では、「Dated periods, a plan, deadlines」は gantt(R5)、「3–7 steps in one direction, no dates」は process(R7)。ところが、期間ではなく時点(月)が並ぶ予定がどちらに当たるのかが作り手に伝わっていない。gantt を選んだ作り手も、節目(milestones)だけの予定は書いていない。\n\nBoxloom はコンテンツの良し悪しを判定しない(Memory)。直すのは SKILL.md と docs/patterns.md の言葉で、check の新しい判定ではない。\n\n## やること\n- docs/patterns.md の R5・R7 で、時点が並ぶ予定がどちらに当たるのかを決める(gantt の節目だけの形か、process の段に日付を持つ形か)。\n- 決めたほうを、SKILL.md の早見表と3.1節の最小の1枚に入れる。",
+      "doneWhen": "patterns.md と SKILL.md の早見表に、時点が並ぶ予定の型が書いてあり、その例が check で警告なしになる",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-12-13T09:47:22.694Z",
+      "updatedAt": "2026-12-13T09:47:22.694Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "slide-patterns",
       "number": 3,
       "kind": "story",
