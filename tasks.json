@@ -2021,6 +2021,27 @@
       "extra": {}
     },
     {
+      "id": "pptx-matrix",
+      "number": 215,
+      "kind": "task",
+      "title": "(仕様の判断)PPTX に描く既定の文(matrix の凡例・はみ出しの印など)の言語をどう決めるか",
+      "status": "backlog",
+      "parent": "oss-release-prep",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "#213 の Fork が見つけた。作者が書かずに Boxloom が PPTX に描く文が日本語のまま:matrix.go の matrixDefaultLegend(凡例の既定「対応・条件つき・非対応・問題あり」)、overflow_mark.go の「ここから %.1f pt はみ出し」(-allow-overflow の印)、marks の既定の「・」、デモの中身。英語の資料に日本語の凡例が出る。\nIR には文書の言語の欄が無い。案:\n- A:IR の meta に任意の lang(ja/en)を足し、無ければ中身の文字から推す。既定の文は言語ごとに持つ(IR の変更なので仕様の判断)。\n- B:IR は変えず、中身の文字(和文の割合)から推すだけ。\n- C:既定の文をテンプレートの値の表に出す(テンプレートは見た目の単位で言語の単位ではないので合わない)。\n- D:既定の文を英語に統一し、日本語は作者が legend で書く。",
+      "doneWhen": "決め方が決まり、PPTX に描く既定の文が文書の言語に合う。試験と docs がある",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-12-13T12:34:41.843Z",
+      "updatedAt": "2026-12-13T12:34:41.843Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "gantt-span-text-overflow",
       "number": 37,
       "kind": "bug",
