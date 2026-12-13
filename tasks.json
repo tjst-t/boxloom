@@ -4838,7 +4838,7 @@
       "number": 210,
       "kind": "task",
       "title": "区切り・主張・終わりのスライドの題でも、行の長さをそろえて1〜2字だけの行を無くす",
-      "status": "in-progress",
+      "status": "done",
       "parent": null,
       "dependsOn": [],
       "milestone": null,
@@ -4846,7 +4846,7 @@
       "labels": [],
       "body": "## なぜ\n#200 で表紙の題は、箱を「行の数を変えない一番狭い幅(禁則をなぞる)」まで縮めて行をそろえた(boxloom/cover_balance.go の balancedTitle、commit 871350e)。区切り(section)・主張(statement)のスライドの題と、終わりのスライドの文(#194 で reportClosingBoxW を足したもの)は前のままで、同じ1字の送りが起こり得る(#200 の Fork の報告)。\n\n## やること\n- 3テンプレートで、区切り・主張・終わりのスライドの題の長さを変えた見本を LibreOffice で描き、1〜2字だけの行が出るかを見る。\n- 出るなら balancedTitle を同じように使う(部品にした骨組み section・statement・closing、report の差し替え)。a:br・字幅の測り方・題の決まりは変えない。\n- 試験(行の数が全幅と同じ・一番狭い・最後の行が3字以上)と docs/fidelity.md の3章。",
       "doneWhen": "区切り・主張・終わりのスライドで1〜2字だけの行が出るかを3テンプレートで確かめた結果が docs/fidelity.md にあり、出るなら直して試験がある。禁止語つきの tools/ci.sh が通る",
-      "resolution": null,
+      "resolution": "起きた(3テンプレートとも、区切り・主張・終わりのスライドで1〜2字の行。LibreOffice で確認)。表紙と同じ balancedTitle(boxloom/title_balance.go に改名)を区切り・主張・終わりと report の frame・agenda・扉・終わりに使い、主張は a:br の位置を変えない幅だけを選ぶ。ゆとりは 1pt では数字の混じる題でかえって1字の行ができたので 1pt+字の大きさの半分にした(表紙も同じ)。commit 6ed26fd、試験 TestSlideTitlesBalanceLines・TestStatementBalanceKeepsPhraseBreaks、docs/fidelity.md 3章。",
       "refs": [],
       "threads": [
         {
@@ -4855,8 +4855,8 @@
         }
       ],
       "createdAt": "2026-12-13T11:27:14.460Z",
-      "updatedAt": "2026-12-13T11:27:14.460Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T12:18:23.088Z",
+      "closedAt": "2026-12-13T12:18:23.088Z",
       "extra": {}
     },
     {
