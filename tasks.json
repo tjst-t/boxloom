@@ -564,6 +564,27 @@
       "extra": {}
     },
     {
+      "id": "gantt-span-yyyy-mm",
+      "number": 208,
+      "kind": "task",
+      "title": "(仕様の判断)Gantt の span の終わりを YYYY-MM で書いたとき、その月を含めるか",
+      "status": "backlog",
+      "parent": "agent-entry",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "low",
+      "labels": [],
+      "body": "#203 で見つけた。いまは `span: 2027-06 .. 2027-09` の終わりはその月の1日(parseIRDate、within-span も同じ)で、軸は6〜8月になる。#191 の作り手(t07)は9月を含めるつもりだったと思われる。#203 では意味を変えず、docs/content-syntax.md 3.5・guide.md・SKILL.md 3.2・schema の Gantt の約束事(vocab.go)に明記しただけ。\n「終わりの月を含める」に変えると IR の意味が変わるので仕様の判断(人に上げる)。作り手の誤りが続くと分かってから判断する。",
+      "doneWhen": "含めるか否かが決まり、変えるなら Go・Schema の説明・docs・試験が合っている",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-12-13T10:55:30.658Z",
+      "updatedAt": "2026-12-13T10:55:30.658Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "slide-patterns",
       "number": 3,
       "kind": "story",
