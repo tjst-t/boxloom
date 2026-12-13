@@ -1886,6 +1886,27 @@
       "extra": {}
     },
     {
+      "id": "github-security-md",
+      "number": 206,
+      "kind": "task",
+      "title": "公開するときに人がする GitHub の設定と、SECURITY.md の約束の見直し",
+      "status": "backlog",
+      "parent": "oss-release-prep",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "#198 で付属の文書を入れたときに残ったもの。公開先が決まってから、人がする(または人の許しを得てする)。\n- リポジトリの Settings → Code security で private vulnerability reporting を有効にする(SECURITY.md がこれを前提にしている)。\n- SECURITY.md の「1週間以内に受け取りを返す」は運用の約束。続けられるかを人が見る。\n- issue のフォームが付けるラベル \"proposal\" を作る(\"bug\" は既定である)。\n- .github/ISSUE_TEMPLATE/config.yml に docs への contact_links を足す(絶対 URL が要る)。CHANGELOG の比較のリンクも同じ。\n- push した後に、issue のフォームが GitHub で正しく出るかを見る。",
+      "doneWhen": "上の5つがすんでいる(公開した後に確かめる)",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-12-13T10:22:25.539Z",
+      "updatedAt": "2026-12-13T10:22:25.539Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "gantt-span-text-overflow",
       "number": 37,
       "kind": "bug",
