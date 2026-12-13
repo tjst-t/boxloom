@@ -4760,7 +4760,7 @@
       "number": 204,
       "kind": "bug",
       "title": "pairs:側の箇条を Boxloom は1行と見積もるが LibreOffice では2行に折れ、下の結論の枠に食い込む",
-      "status": "in-progress",
+      "status": "done",
       "parent": null,
       "dependsOn": [],
       "milestone": null,
@@ -4768,7 +4768,7 @@
       "labels": [],
       "body": "## 経緯\n#191 で見つけた。examples/density-eval/f9-sonnet/boxloom/t05.bx.md の4枚目(light、:::::pairs の3つ目の対の右の側)。\n\n右の側の箇条「指導者の登録は41人で、要るのは58人。あと17人が足りない」について:\n- check の容量では、この対は lines 2(箇条2つで1行ずつ)、余りは 41.5pt。\n- LibreOffice の画像では1つ目の箇条が2行に折れ(「い」の1字だけ次の行)、2つ目の箇条の下端が :::takeaway の枠の上端に食い込む。\n- tools/density_metrics.py は数えなかった。\n\n## 確かめ方\n- 同じ箇条を pairs の側の幅で測り、字体の寸法・widthMargin・箇条の字下げ(印の幅)が幅から引かれているかを見る。\n- 描き手の差(LibreOffice の字の置き換え)なのか、Boxloom の見積もりの誤りなのかを分ける。docs/fidelity.md の確かめの見本と照らす。",
       "doneWhen": "原因(見積もりの誤りか描き手の差か)を書き、見積もりの誤りなら直して、この箇条が LibreOffice の画像で下の枠に触れないことを確かめる。描き手の差なら docs/fidelity.md に例として書く",
-      "resolution": null,
+      "resolution": "描き手の差だった(見積もりの誤りではない)。LibreOffice は和文と欧文・数字の境目ごとに 0.25em の空きを足す(#183 と同じ)。この行は境目が6つで 24pt 広がり、473.6pt の枠を越える。dark・light は asianLatinSpacingEm が 0 なので、この空きを測りに入れない。docs/fidelity.md の3章に例を書いた(commit 3ebc692)。light を 0.25 にすると1行に入ることは確かめたが、既定を変えるかは Base に上げた。",
       "refs": [],
       "threads": [
         {
@@ -4777,8 +4777,8 @@
         }
       ],
       "createdAt": "2026-12-13T09:47:49.849Z",
-      "updatedAt": "2026-12-13T10:22:19.741Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T10:59:36.575Z",
+      "closedAt": "2026-12-13T10:59:36.575Z",
       "extra": {}
     }
   ]
