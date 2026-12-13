@@ -2073,6 +2073,32 @@
       "extra": {}
     },
     {
+      "id": "go-module-github-com-tjst-t-boxloom-boxl",
+      "number": 218,
+      "kind": "task",
+      "title": "Go の module の名前を github.com/tjst-t/boxloom/boxloom に変え、README に go install を書く",
+      "status": "in-progress",
+      "parent": "oss-release-prep",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "人が決めた(2026-12-13)。いまの go.mod は `module boxloom` なので、`go install` で入れられない。#196(配る実行ファイル)は done。\n\n- boxloom/go.mod の module を github.com/tjst-t/boxloom/boxloom にし、import をすべて直す(cmd/boxloom、試験、examples/libuse の replace など)。\n- module がリポジトリの下のフォルダにあるので、Go の版のタグは `boxloom/vX.Y.Z` の形が要る。release.yml・docs/build.md のタグの扱いを合わせる(例:`vX.Y.Z` と `boxloom/vX.Y.Z` を同じ commit に付ける)。\n- README の Install に `go install github.com/tjst-t/boxloom/boxloom/cmd/boxloom@latest` を書く。docs/library.md・guide.md・CONTRIBUTING の import の例も直す。",
+      "doneWhen": "go.mod の module が github.com/tjst-t/boxloom/boxloom。grep で古い import(`\"boxloom\"` を module として指すもの)が0件。examples/libuse が build できる。リポジトリの外の空のフォルダで、replace を使った go install(またはローカルの GOPROXY=off の確かめ)で cmd/boxloom が入る。README に go install があり、版のタグの形が docs/build.md に書いてある。禁止語つき tools/ci.sh と samples が通る。",
+      "resolution": null,
+      "refs": [],
+      "threads": [
+        {
+          "projectId": "6c989bef-a72e-40ee-9c2e-c559fbdd77e3",
+          "threadId": "0d5c04a5-6a7a-4131-bbd1-1943cc5d46a4"
+        }
+      ],
+      "createdAt": "2026-12-13T13:16:07.391Z",
+      "updatedAt": "2026-12-13T13:16:07.391Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "gantt-span-text-overflow",
       "number": 37,
       "kind": "bug",
