@@ -4521,7 +4521,7 @@
       "number": 194,
       "kind": "bug",
       "title": "終わりのスライド(closing)の文が題のプレースホルダーに入らず、アウトライン表示に題が出ない。report では最後の1字だけ次の行に送られる",
-      "status": "in-progress",
+      "status": "done",
       "parent": null,
       "dependsOn": [],
       "milestone": null,
@@ -4529,7 +4529,7 @@
       "labels": [],
       "body": "#189 の見本(examples/renderer-check/)で見つかった。docs/fidelity.md の3章の1・2。ストーリー #5(見た目のトークンとテンプレートの質)に関わる。\n1. closing のスライドに p:ph type=\"title\" が無い(boxloom/closing.go・report.go は文を普通のテキストボックスで書いている)。LibreOffice のアウトラインに題が出ない。#5 の「アウトライン表示に題が出る」に掛かる。Memory #1301886 の決まり(題はレイアウトのプレースホルダーで書き、位置は図形の側のまま)に合わせる。\n2. report の終わりのスライドの文「ご清聴ありがとうございました」が、LibreOffice で2行目に「た」1字だけ送られる。幅の見積もりか、折り返しの扱いを見る。",
       "doneWhen": "dark・light・report の closing のスライドの題がプレースホルダー(ph type=\"title\" か ctrTitle)で書かれ、試験で確かめている。renderer_check.sh の report を LibreOffice で画像にして、終わりのスライドの文が1字だけ次の行に送られていない。tools/ci.sh が通る",
-      "resolution": null,
+      "resolution": "main 120de54。終わりのスライドの文を題のプレースホルダー(題だけのレイアウト)に書く。report は文が1行に入るなら終わりの箱を伸ばす(原因:箱の幅 0.53 で文の入る幅 408.8pt に対し文が約 434pt)。",
       "refs": [],
       "threads": [
         {
@@ -4538,8 +4538,8 @@
         }
       ],
       "createdAt": "2026-12-13T09:13:35.292Z",
-      "updatedAt": "2026-12-13T09:13:35.292Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T09:28:41.559Z",
+      "closedAt": "2026-12-13T09:28:41.559Z",
       "extra": {}
     }
   ]
