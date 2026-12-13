@@ -1662,7 +1662,7 @@
       "kind": "task",
       "title": "表紙の題でも最後の1〜2字だけ次の行に送られることがあるかを確かめ、あれば直す",
       "status": "ready",
-      "parent": "tokens-template",
+      "parent": null,
       "dependsOn": [],
       "milestone": null,
       "priority": "low",
@@ -1673,7 +1673,7 @@
       "refs": [],
       "threads": [],
       "createdAt": "2026-12-13T09:29:18.994Z",
-      "updatedAt": "2026-12-13T09:29:18.994Z",
+      "updatedAt": "2026-12-13T09:47:18.763Z",
       "closedAt": null,
       "extra": {}
     },
