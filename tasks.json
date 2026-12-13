@@ -1535,6 +1535,29 @@
       "extra": {}
     },
     {
+      "id": "outline-title-check",
+      "number": 199,
+      "kind": "task",
+      "title": "全部のスライドの題がプレースホルダーにあることを、確かめの見本(3テンプレート)で機械的に検査する",
+      "status": "ready",
+      "parent": "tokens-template",
+      "dependsOn": [
+        "closing-title-placeholder"
+      ],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "## なぜ\nストーリー #5 の完了条件「アウトライン表示に全部のスライドの題が出る」。#189 で終わりのスライドだけ題のプレースホルダーが無いと分かった(#194 で直す)。人がアプリで開けないので、同じ抜けがまた起きないよう機械で見張る。\n\n## やること\n- examples/renderer-check/ の dark・light・report を組み立て、全部のスライドに題のプレースホルダー(ph type が title か ctrTitle)があり、文が空でないことを確かめる試験を足す(go test か tools/validate_pptx.py の検査。tools/ci.sh で流れること)。\n- 題が無くてよいスライドがあるなら(例:画像だけのスライド)、その理由を docs/fidelity.md に書いて試験で除く。\n- LibreOffice の ODP への変換で、アウトラインに全部の題が出ることを1回確かめ、docs/fidelity.md の2章の該当の行を更新する。",
+      "doneWhen": "3テンプレートの見本の全部のスライドに題のプレースホルダーがあることを tools/ci.sh で流れる試験で確かめ、docs/fidelity.md の LibreOffice の列が ○ になっている",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-12-13T09:20:42.130Z",
+      "updatedAt": "2026-12-13T09:20:42.130Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "oss-release-prep",
       "number": 6,
       "kind": "story",
