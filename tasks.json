@@ -1011,7 +1011,7 @@
       "number": 196,
       "kind": "task",
       "title": "配る実行ファイルを作る道:version コマンド、OS ごとの実行ファイルと checksum を作るスクリプト、タグで下書きのリリースを作る workflow",
-      "status": "in-progress",
+      "status": "done",
       "parent": "oss-release-prep",
       "dependsOn": [],
       "milestone": null,
@@ -1019,7 +1019,7 @@
       "labels": [],
       "body": "## なぜ\nBoxloom の売りの1つは「依存ゼロの単一バイナリ」だが、配る道が無い。go.mod の module は `boxloom` なので `go install github.com/...@latest` も使えない(module の名前を変えるかは人の判断。このタスクでは変えない)。\n\n## やること\n- `boxloom version`(と -version)を足す。版は go build の -ldflags で埋め、無ければ `dev`。\n- tools/release.sh:linux/amd64・linux/arm64・darwin/amd64・darwin/arm64・windows/amd64 の実行ファイルを作り、アーカイブと SHA256SUMS を出す(CGO なし)。\n- .github/workflows/release.yml:`v*` のタグが push されたときだけ、tools/ci.sh を通してから release.sh を流し、**下書き(draft)**のリリースに付ける。公開はしない(人が下書きを見て出す)。\n- README に Install の節(リリースからの入手と、ソースからの build)。docs/build.md にリリースの作り方。",
       "doneWhen": "boxloom version が版を出し、tools/release.sh が5つの実行ファイルと SHA256SUMS を作る(ローカルで流して確かめる)。release.yml がタグでだけ動き draft で作る。README・docs/build.md に書いてある。tools/ci.sh が通る",
-      "resolution": null,
+      "resolution": "main a9b0ea9。version コマンド・tools/release.sh・release.yml(v* タグで draft)・README Install・docs/build.md。ローカルで release.sh 0.0.0-test、sha256sum -c、linux/amd64 で version・build、actionlint、禁止語つき ci.sh が通った。GitHub では未実行。",
       "refs": [],
       "threads": [
         {
@@ -1028,8 +1028,8 @@
         }
       ],
       "createdAt": "2026-12-13T09:20:25.674Z",
-      "updatedAt": "2026-12-13T09:21:13.631Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T09:40:03.564Z",
+      "closedAt": "2026-12-13T09:40:03.564Z",
       "extra": {}
     },
     {
