@@ -2042,6 +2042,32 @@
       "extra": {}
     },
     {
+      "id": "color-colour-color",
+      "number": 216,
+      "kind": "task",
+      "title": "英語の文のつづりを color にそろえる(colour と color が混ざっている)",
+      "status": "in-progress",
+      "parent": "oss-release-prep",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "low",
+      "labels": [],
+      "body": "#213 の Fork が見つけた。hint などの Go の文では colour(12か所ほど)、schema の description では color(32か所ほど)が混ざっている。キー名・コードの識別子・CSS 的な語に合わせ、利用者に見える英語の文(message・hint・schema の description・-h・SKILL.md・docs/guide.md・README・CHANGELOG など)を color(米国のつづり)にそろえる。キーや code の値は変えない。",
+      "doneWhen": "リポジトリの英語の文に colour(大文字・複数形を含む)が0件(grep -ri で測る)。禁止語つきの tools/ci.sh が通る",
+      "resolution": null,
+      "refs": [],
+      "threads": [
+        {
+          "projectId": "6c989bef-a72e-40ee-9c2e-c559fbdd77e3",
+          "threadId": "0d5c04a5-6a7a-4131-bbd1-1943cc5d46a4"
+        }
+      ],
+      "createdAt": "2026-12-13T12:34:48.554Z",
+      "updatedAt": "2026-12-13T12:34:48.554Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "gantt-span-text-overflow",
       "number": 37,
       "kind": "bug",
