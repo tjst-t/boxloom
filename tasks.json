@@ -234,6 +234,27 @@
       "extra": {}
     },
     {
+      "id": "other-apps-check",
+      "number": 195,
+      "kind": "task",
+      "title": "PowerPoint・Google Slides・Keynote で見本を開いて確かめる(人の手が要る。確かめる人か手段ができたら)",
+      "status": "backlog",
+      "parent": "verify-hypothesis",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "low",
+      "labels": [],
+      "body": "#14・#44 から移した残り。2026-12-13 に、人がアプリで開いて確かめることはできないと決まった。それまでは LibreOffice と機械の検査(tools/validate_pptx.py の XSD・参照の整合・--soffice)で代え、docs/fidelity.md の2章の PowerPoint・Google Slides・Keynote の列は「未確認」のままにする。\n\nやること(手段ができたら):sh tools/renderer_check.sh で PPTX を作り、3つのアプリで開いて docs/fidelity.md の2章の表を埋める。chart は docs/subsystem.md の12節の表にも写す(データの編集で埋め込みの表が開くか)。見つかった崩れは bug にする。",
+      "doneWhen": "docs/fidelity.md の2章の PowerPoint・Google Slides・Keynote の列が埋まり、見つかった崩れが Backlog にある",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-12-13T09:18:49.198Z",
+      "updatedAt": "2026-12-13T09:18:49.198Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "agent-entry",
       "number": 2,
       "kind": "story",
