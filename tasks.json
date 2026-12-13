@@ -1105,7 +1105,7 @@
       "number": 198,
       "kind": "task",
       "title": "公開向けの付属の文書:SECURITY.md・issue と PR のひな形・CHANGELOG.md",
-      "status": "in-progress",
+      "status": "done",
       "parent": "oss-release-prep",
       "dependsOn": [],
       "milestone": null,
@@ -1113,7 +1113,7 @@
       "labels": [],
       "body": "## なぜ\nOSS として出すときに外の人が最初に見る付属の文書が無い。CONTRIBUTING.md の「エンジンは誰でも、見た目の判断は少人数(taste owner)」の分け方を、issue のひな形でも入口から分けたい。\n\n## やること(英語)\n- SECURITY.md:脆弱性の知らせ方(GitHub の private vulnerability reporting を使う、と書く。メールアドレスは書かない)。\n- .github/ISSUE_TEMPLATE/:bug(入力の .bx.md・コマンド・check の出力・版)と pattern/look の提案(CONTRIBUTING の taste の節を指す)、config.yml。\n- .github/PULL_REQUEST_TEMPLATE.md:tools/ci.sh を通したか、見た目を変えたなら事前の合意の issue。\n- CHANGELOG.md:Keep a Changelog の形で Unreleased に、git の履歴から主な機能を短くまとめる(固有名・業務の話は書かない)。",
       "doneWhen": "SECURITY.md・.github/ISSUE_TEMPLATE/(bug・提案・config.yml)・.github/PULL_REQUEST_TEMPLATE.md・CHANGELOG.md があり、README か CONTRIBUTING から指している。tools/ci.sh が通る",
-      "resolution": null,
+      "resolution": "59c679f で main に入れた(SECURITY.md・issue のフォーム bug/proposal と config.yml・PR のひな形・CHANGELOG.md、README と CONTRIBUTING から指す)。禁止語つき tools/ci.sh 通過。",
       "refs": [],
       "threads": [
         {
@@ -1122,8 +1122,8 @@
         }
       ],
       "createdAt": "2026-12-13T09:20:36.683Z",
-      "updatedAt": "2026-12-13T10:03:08.138Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T10:21:00.722Z",
+      "closedAt": "2026-12-13T10:21:00.722Z",
       "extra": {}
     },
     {
