@@ -594,7 +594,7 @@
       "number": 209,
       "kind": "task",
       "title": "dark・light の fonts.asianLatinSpacingEm を 0.25 にする(和文と欧文の境目の空きを測る)",
-      "status": "in-progress",
+      "status": "done",
       "parent": "agent-entry",
       "dependsOn": [],
       "milestone": null,
@@ -602,7 +602,7 @@
       "labels": [],
       "body": "## なぜ\n#204 で、pairs の箇条が LibreOffice で2行に折れた原因は描き手の差と分かった(docs/fidelity.md 3章)。LibreOffice は和文と欧文・数字の境目ごとに 0.25em の空きを足すが、dark・light は asianLatinSpacingEm が 0 なので測りに入らない。report は #183 で 0.25 にしてある。Base が案A(0.25 にして report とそろえる)と決めた。PowerPoint がこの空きを入れるかは分からないが、入れなければ余白が少し増えるだけで崩れない側に倒れる。\n\n## 影響(#204 の Fork が測った)\n見本 442 通りのうち 84 通りで測りが変わる。新しい layout-overflow 18 件(dark・light 用の examples/md/ai-society.bx.md の slides/12・19、他は density-eval・eval の見本)。fill-ratio 6・process-detail-orphan 2・spare-width 2 が消える。TestAsianLatinGap・TestOutputsGolden・TestExamplesDoNotOverflow が落ちる。\n\n## やること\n- boxloom/templates/dark.json・light.json の fonts.asianLatinSpacingEm を 0.25。\n- ai-society.bx.md の2枚を、意味を変えずに分ける・削るなどで収める。試験を直し、golden を作り直す。\n- density-eval・eval の見本は評価の記録なので中身は変えない(試験の対象なら、その扱いを報告)。\n- docs/fonts.md・docs/template-values.md・docs/fidelity.md の該当箇所を合わせる。\n- t05 の4枚目を LibreOffice で描き、箇条が takeaway の枠に触れないことを画像で確かめる。",
       "doneWhen": "dark・light の asianLatinSpacingEm が 0.25、examples の dark・light 用の見本に layout-overflow が無い、t05 の4枚目が LibreOffice で枠に触れない、禁止語つき tools/ci.sh が通る",
-      "resolution": null,
+      "resolution": "4725f69 で main に入れた。dark・light の asianLatinSpacingEm 0.25、ai-society の2枚を箇条の短縮で収めた、t05 の4枚目は LibreOffice で light・dark とも枠に触れない、禁止語つき ci.sh 通過。",
       "refs": [],
       "threads": [
         {
@@ -611,8 +611,8 @@
         }
       ],
       "createdAt": "2026-12-13T11:00:19.225Z",
-      "updatedAt": "2026-12-13T11:00:19.225Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T11:47:00.497Z",
+      "closedAt": "2026-12-13T11:47:00.497Z",
       "extra": {}
     },
     {
