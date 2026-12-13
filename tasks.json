@@ -1770,7 +1770,7 @@
       "number": 200,
       "kind": "task",
       "title": "表紙の題でも最後の1〜2字だけ次の行に送られることがあるかを確かめ、あれば直す",
-      "status": "in-progress",
+      "status": "done",
       "parent": null,
       "dependsOn": [],
       "milestone": null,
@@ -1778,7 +1778,7 @@
       "labels": [],
       "body": "#194 の Fork の報告から。report の終わりのスライドで「た」1字だけ送られたのは、箱の幅(ページの 0.53)が文に足りなかったため。表紙の題(ctrTitle)も同じ 0.53 の箱なので、同じことが起こり得る。まだ見てはいない。\n\nやること:3テンプレートで、表紙の題の長さを変えた見本を作り、LibreOffice の画像で最後の1〜2字だけ送られるかを見る。起きるなら、#194 の reportClosingBoxW と同じ考え方か、題の折り返しの扱いで直す(a:br・字幅の測り方・題の決まりは変えない。変える必要があれば Base に上げる)。",
       "doneWhen": "表紙の題で最後の1〜2字だけ送られるかを3テンプレートで確かめた結果が docs/fidelity.md の3章にあり、起きるなら直して試験がある。tools/ci.sh が通る",
-      "resolution": null,
+      "resolution": "起きた(dark・light は24字で1字、report は13字・25字で1字が2行目に残った)。表紙の題が折れるときは、禁則をなぞっても行の数が変わらない一番狭い幅まで題の箱を縮め、行の長さをそろえるようにした(commit 871350e、boxloom/cover_balance.go、試験 TestCoverTitleBalancesLines)。結果は docs/fidelity.md の3章。",
       "refs": [],
       "threads": [
         {
@@ -1787,8 +1787,8 @@
         }
       ],
       "createdAt": "2026-12-13T09:29:18.994Z",
-      "updatedAt": "2026-12-13T10:45:37.607Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T11:26:48.124Z",
+      "closedAt": "2026-12-13T11:26:48.124Z",
       "extra": {}
     },
     {
