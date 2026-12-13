@@ -4966,7 +4966,7 @@
       "number": 214,
       "kind": "task",
       "title": "見本の PPTX の作り直しを1つのスクリプトにし、Base のマージ後の検査で out/ とのずれを見張る",
-      "status": "in-progress",
+      "status": "done",
       "parent": null,
       "dependsOn": [],
       "milestone": null,
@@ -4974,7 +4974,7 @@
       "labels": [],
       "body": "#212 で boxloom/out/ の10件を作り直した。同じ入力からバイト列が同じになる(zip の時刻は固定)ので、作り直して比べるだけでずれを見張れる。Base は #212 の Fork の案B を採る:Fork の毎回の CI には入れず、Base のマージ後の検査でだけ比べ、ずれたら作り直しの bug を立てる(見本のバイナリの差分を毎回出さないため)。\nやること:\n- tools/regen_out.sh:10件の作り方(引数なしの go run ./cmd/boxloom で boxloom_dark/light、build で demo-deck・gantt-full・ai-society・subsystems-showcase・text-patterns)を1つにまとめる。出力先を引数で変えられる。\n- tools/ci.sh に段 samples(既定では流さない):一時ディレクトリに作って cmp で boxloom/out と比べ、違うファイルの名前を出して落ちる。\n- docs/build.md の作り直し方の項目はスクリプトを指すだけにする。CLAUDE.md の「開発の進め方」の表のマージ後のテストの行に samples を足す。",
       "doneWhen": "tools/regen_out.sh で作った10件が今の boxloom/out と同じ(cmp)。sh tools/ci.sh samples が今の main で通り、1件を壊すと落ちる。既定の sh tools/ci.sh には samples が入らない。禁止語つきの tools/ci.sh が通る",
-      "resolution": null,
+      "resolution": "commit 0001456 で main に入れた。tools/regen_out.sh と ci.sh のステップ samples(既定では流さない)。rebase 後に禁止語つきの ci.sh と samples が通り、1件を壊すと落ちることを確かめた。",
       "refs": [],
       "threads": [
         {
@@ -4983,8 +4983,8 @@
         }
       ],
       "createdAt": "2026-12-13T12:26:40.161Z",
-      "updatedAt": "2026-12-13T12:26:40.161Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T12:41:16.035Z",
+      "closedAt": "2026-12-13T12:41:16.035Z",
       "extra": {}
     }
   ]
