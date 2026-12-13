@@ -4377,6 +4377,32 @@
       "updatedAt": "2026-11-17T01:59:41.284Z",
       "closedAt": "2026-11-17T01:59:41.284Z",
       "extra": {}
+    },
+    {
+      "id": "readme-commands-table",
+      "number": 193,
+      "kind": "bug",
+      "title": "README の Commands の表が崩れている(fonts の行が表の外にある)",
+      "status": "in-progress",
+      "parent": null,
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "#192 の Fork が見つけた。README.md の Commands の表で、`fonts` の行が表の後ろの段落(-template の説明)の下に離れて置かれ、表の行として出ない。あわせて、同梱のテンプレートの名前に report が抜けており、`templates`・`mcp` のコマンドが表に無い。",
+      "doneWhen": "README の Commands の表に fonts・templates・mcp の行があり、表が途中で切れていない。同梱のテンプレートの名前が templates/ のファイル(dark・light・report)と合う",
+      "resolution": null,
+      "refs": [],
+      "threads": [
+        {
+          "projectId": "6c989bef-a72e-40ee-9c2e-c559fbdd77e3",
+          "threadId": "0d5c04a5-6a7a-4131-bbd1-1943cc5d46a4"
+        }
+      ],
+      "createdAt": "2026-12-13T08:40:58.008Z",
+      "updatedAt": "2026-12-13T08:40:58.008Z",
+      "closedAt": null,
+      "extra": {}
     }
   ]
 }
