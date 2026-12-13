@@ -1999,7 +1999,7 @@
       "number": 213,
       "kind": "task",
       "title": "schema の説明・誤りの expected・CLI のフラグの説明を英語にする",
-      "status": "in-progress",
+      "status": "done",
       "parent": "oss-release-prep",
       "dependsOn": [],
       "milestone": null,
@@ -2007,7 +2007,7 @@
       "labels": [],
       "body": "## なぜ\n#205 で check・build・parse の message と hint は英語になった。その Fork が、まだ日本語の所を3つ見つけた。OSS として出す前に、利用者と AI に見える文を英語にそろえる(message を英語にする今の決まりの延長で、新しい仕様ではない)。\n1. `boxloom schema` が AI に渡す説明:囲みの Label・Meaning・Contains(「段落」「箇条」など)、サブシステムの Markdown の約束事(vocab.go ほか)。\n2. 誤りの expected に入る日本語の語(例::::column・pairs の側・topic に置けるものの一覧 [\"段落\", \"箇条\", …])。#205 では hint 用に英語の言い方 columnContainsEN を足したが、schema 側は日本語のまま。\n3. CLI のフラグの説明・使い方の文(cmd/boxloom/main.go ほか)。\n\n## 注意\nschema の出力・expected の値が変わるので、試験・testdata/outputs-golden.json・docs/schema-command.md・SKILL.md・guide.md への影響が大きい。日本語の言い方と英語の言い方を二重に持たず、1つにする(columnContainsEN のような写しは畳む)。日本語で書かれた設計の docs(docs/*.md の日本語の地の文)は対象外。Schema(schema/*.json)の description も日本語なら同じく英語に(正本は schema/、go generate で写す)。",
       "doneWhen": "`boxloom schema` の出力・Issue の expected・CLI の -h と使い方の文に U+3000 以降の文字が0件(作者の例として引く日本語の文を除き、測り方を報告に書く)。schema/*.json の description も同じ。禁止語つきの tools/ci.sh が通る",
-      "resolution": null,
+      "resolution": "commit 8eef9c2・3a7430a・a603f38 で main に入れた。schema の出力(全テンプレート)・各コマンドの -h・MCP の tools/list・schema/*.json の title/description で U+3000 以降の文字は0件(例外は Schema の pattern \"[0-9０-９]\" の1か所)。試験 TestSchemaOutputEnglish・TestHelpEnglish が見張る。禁止語の検査つきの tools/ci.sh が通った。",
       "refs": [],
       "threads": [
         {
@@ -2016,8 +2016,8 @@
         }
       ],
       "createdAt": "2026-12-13T12:09:19.544Z",
-      "updatedAt": "2026-12-13T12:09:19.544Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T12:34:10.733Z",
+      "closedAt": "2026-12-13T12:34:10.733Z",
       "extra": {}
     },
     {
