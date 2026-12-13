@@ -1860,6 +1860,27 @@
       "extra": {}
     },
     {
+      "id": "hint-message",
+      "number": 205,
+      "kind": "task",
+      "title": "警告・誤りの hint を英語にする(message と同じく)",
+      "status": "ready",
+      "parent": "oss-release-prep",
+      "dependsOn": [],
+      "milestone": null,
+      "priority": "normal",
+      "labels": [],
+      "body": "## なぜ\n#197(英語の手引き)の Fork が見つけた:check・build の Issue の message は英語だが hint の多くが日本語で、英語の利用者が読めない。OSS として出す前に揃える。message が英語である今の決まりに合わせるだけで、新しい仕様ではない。\n\n## やること\n- Go の Issue を作る所の hint を英語にする(code・path・message の形は変えない)。\n- 試験・docs(guide.md 9章の「hint は今は多くが日本語」の注記、SKILL.md 5節の写しがあれば)を合わせる。\n- 日本語の docs に hint の文をそのまま引いている所があれば直す。",
+      "doneWhen": "boxloom/ の Go のソース(試験を除く)で hint に入る文字列に U+3000 以降の文字が0件(grep で測る)。guide.md の日本語 hint の注記を外した。tools/ci.sh が通る",
+      "resolution": null,
+      "refs": [],
+      "threads": [],
+      "createdAt": "2026-12-13T10:02:45.604Z",
+      "updatedAt": "2026-12-13T10:02:45.604Z",
+      "closedAt": null,
+      "extra": {}
+    },
+    {
       "id": "gantt-span-text-overflow",
       "number": 37,
       "kind": "bug",
