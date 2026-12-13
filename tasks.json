@@ -58,23 +58,20 @@
       "number": 14,
       "kind": "task",
       "title": "PowerPoint・Google Slides・Keynote・LibreOffice で開いて崩れを確かめる表を作る",
-      "status": "ready",
+      "status": "done",
       "parent": "verify-hypothesis",
-      "dependsOn": [
-        "font-policy",
-        "14-44"
-      ],
+      "dependsOn": [],
       "milestone": null,
       "priority": "normal",
       "labels": [],
       "body": "examples の PPTX(demo-deck・gantt-full・speaker-notes・はみ出しの例)を4つの環境で開く。重なり・はみ出し・字体の置き換え・破線・角丸・ノートを見る。PowerPoint・Keynote は人の手が要る。手順と結果の表を docs/fidelity.md に置き、新しい要素を足すたびに更新する。",
       "doneWhen": "docs/fidelity.md に4環境×例の結果の表があり、見つかった崩れはバグとして Backlog にある",
-      "resolution": null,
+      "resolution": "範囲を狭めて閉じた。docs/fidelity.md に確かめる点×4アプリの表があり、LibreOffice の列は #189 で埋まった。見つかった崩れは bug #194。人がアプリで開くことはできないので、PowerPoint・Google Slides・Keynote の列は未確認のまま、残りを #195 に移した。",
       "refs": [],
       "threads": [],
       "createdAt": "2026-11-11T02:02:58.763Z",
-      "updatedAt": "2026-11-30T15:29:03.527Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T09:18:54.688Z",
+      "closedAt": "2026-12-13T09:18:54.688Z",
       "extra": {}
     },
     {
