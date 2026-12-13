@@ -521,7 +521,7 @@
       "number": 202,
       "kind": "task",
       "title": "SKILL.md:日付のついた数段の予定(4月 決定→6月 募集→9月 開始)を process で書く作り手が多い。process と gantt の境を早見表に書く",
-      "status": "ready",
+      "status": "in-progress",
       "parent": "agent-entry",
       "dependsOn": [],
       "milestone": null,
@@ -531,9 +531,14 @@
       "doneWhen": "patterns.md と SKILL.md の早見表に、時点が並ぶ予定の型が書いてあり、その例が check で警告なしになる",
       "resolution": null,
       "refs": [],
-      "threads": [],
+      "threads": [
+        {
+          "projectId": "6c989bef-a72e-40ee-9c2e-c559fbdd77e3",
+          "threadId": "0d5c04a5-6a7a-4131-bbd1-1943cc5d46a4"
+        }
+      ],
       "createdAt": "2026-12-13T09:47:22.694Z",
-      "updatedAt": "2026-12-13T09:47:22.694Z",
+      "updatedAt": "2026-12-13T10:31:44.504Z",
       "closedAt": null,
       "extra": {}
     },
