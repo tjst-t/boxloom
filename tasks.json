@@ -4838,7 +4838,7 @@
       "number": 211,
       "kind": "task",
       "title": "tools/ci.sh の go test が負荷の高いときに既定の10分を越えて止まる",
-      "status": "in-progress",
+      "status": "done",
       "parent": null,
       "dependsOn": [],
       "milestone": null,
@@ -4846,7 +4846,7 @@
       "labels": [],
       "body": "#209 の Fork が、rebase 後の CI で go test 全体が既定の10分(go test の -timeout)を越えて止まったと報告。マシンの負荷(load average 約18、並行の Fork が多い)のためで、試験の失敗ではない。GOFLAGS=-timeout=40m で流し直すと約7分で通った。\nやること:tools/ci.sh の go test に十分な -timeout を明示する(GOFLAGS で上書きできるまま)。GitHub Actions の workflow も ci.sh を流すので合わせて確かめる。遅い試験があれば上位を測って報告(直すかは別)。",
       "doneWhen": "tools/ci.sh の go test に -timeout が明示され、禁止語つきの tools/ci.sh が通る。遅い試験の上位5つの時間を報告に書く",
-      "resolution": null,
+      "resolution": "0b8c8cc: tools/ci.sh の go test に -timeout \"${BOXLOOM_GO_TEST_TIMEOUT:-30m}\" を明示(docs/build.md・CONTRIBUTING.md に説明)。禁止語つき ci.sh が通った(go test 298.6s)。遅い試験の上位5つ(load 約8〜12):TestMatrixShortWordNoCliff 27.9s・TestLayoutRoundTrip 25.4s・TestOutputsGolden 24.7s・TestFitSplitSlides 24.1s・TestFitGrowNeverOverflows 21.5s。",
       "refs": [],
       "threads": [
         {
@@ -4855,8 +4855,8 @@
         }
       ],
       "createdAt": "2026-12-13T11:47:25.086Z",
-      "updatedAt": "2026-12-13T11:47:25.086Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-13T12:02:19.277Z",
+      "closedAt": "2026-12-13T12:02:19.277Z",
       "extra": {}
     },
     {
